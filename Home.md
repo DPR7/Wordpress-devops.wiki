@@ -2,6 +2,7 @@ Welcome to the Wordpress-devops wiki!
 
 Template hierarchy<br>
 https://developer.wordpress.org/themes/basics/template-hierarchy/
+https://developer.wordpress.org/themes/basics/template-files/
 
 Header<br>
 https://developer.wordpress.org/reference/functions/get_header/
